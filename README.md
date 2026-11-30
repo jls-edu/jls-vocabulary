@@ -1,4 +1,4 @@
-# JLS ULSAN VOCABULARY
+# JLS VOCABULARY
 
 GitHub Pages용 단어 학습 웹앱입니다.
 
