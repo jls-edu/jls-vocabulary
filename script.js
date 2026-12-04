@@ -90,7 +90,7 @@ function speakerButton(word, compact = false) {
 async function loadWords() {
   if (Array.isArray(window.JLS_WORDS) && window.JLS_WORDS.length > 0) { state.words = window.JLS_WORDS; return; }
   try {
-    const response = await fetch("words.json");
+    const response = await fetch("https://jls-vocabulary-api.jjjungsang.workers.dev/");
     if (!response.ok) throw new Error("words.json 로딩 실패");
     state.words = await response.json();
   } catch (error) {
