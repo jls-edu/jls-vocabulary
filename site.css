@@ -999,3 +999,6 @@ body[data-page="setup"] .difficulty-source{background:#fffaf0;border:1px solid #
 /* Final branding: keep the graphic as the accessible main heading, without a label pill. */
 .pilotHero h1.brand-hero-title{margin:0;padding:0;background:none;border:0;border-radius:0;box-shadow:none;max-width:100%;line-height:1;display:block}
 #top .topbrand{justify-content:center;min-height:52px}
+
+/* Official ranking: responsive live text and existing graphics. */
+.rank-filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:10px;text-align:left}.rank-filters label{display:grid;gap:4px;font-size:.82rem}.rank-filters select{width:100%;min-width:0}.rank-podium-labels{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.rank-top{display:grid;gap:4px;text-align:center;background:#fff5d7;color:#593a14;border:1px solid #d7b66e;border-radius:12px;padding:8px;overflow-wrap:anywhere}.rank-top strong{font-size:1rem}.rank-position{min-width:24px;text-align:center}.rank-filters+.ranking-podium{max-height:180px;object-fit:contain}
